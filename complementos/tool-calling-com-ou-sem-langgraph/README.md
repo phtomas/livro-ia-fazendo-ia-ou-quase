@@ -20,6 +20,33 @@ Atenção: `bind_tools()` apresenta as ferramentas ao modelo, **mas não executa
 
 Nenhuma das abordagens exige que uma *skill* seja escrita em LangGraph. Provedores de modelos diferentes implementam ferramentas por APIs distintas; verifique o contrato do SDK adotado.
 
+## Três caminhos: execução local, na nuvem e híbrida
+
+É possível construir agentes com ferramentas sem possuir um servidor próprio ou uma GPU dedicada. LangGraph pode organizar o fluxo de trabalho nos três cenários abaixo; também é possível usar outro orquestrador. **Orquestração e infraestrutura de execução são camadas diferentes.** O framework não fornece por si só capacidade computacional, acesso a hardware ou licenças de ferramentas.
+
+| Camada | Local (ex.: IALabs) | Nuvem | Híbrida |
+| --- | --- | --- | --- |
+| Modelo | Local ou via API | Via API ou modelo hospedado | Local e/ou remoto |
+| Orquestração | LangGraph ou outro runtime | LangGraph ou outro runtime hospedado | Local ou remota |
+| Ferramentas | Funções Python, APIs e servidores MCP | APIs, MCP e executores remotos | Ferramentas locais e remotas |
+| Execução | Computador próprio | Servidor, contêiner ou sandbox remoto | Conforme a tarefa |
+| Estado e evidências | Disco e banco de dados locais | Armazenamento e checkpoints persistentes configurados | Persistência e sincronização controladas |
+| Custo e controle | Hardware, energia, manutenção e eventuais APIs | Infraestrutura, tokens, armazenamento e tráfego | Combinação dos dois |
+
+**Sem máquinas próprias:** um leitor pode iniciar com um LLM via API, um processo Python com LangGraph hospedado e ferramentas autorizadas. Git, testes, compilação, simulação e até síntese FPGA podem ser executados remotamente quando o ambiente dispõe dos programas, licenças, recursos e permissões necessários. Acesso a equipamentos físicos locais requer uma ponte ou serviço autorizado junto ao hardware. Não é preciso comprar uma GPU para experimentar a arquitetura.
+
+**Com máquinas próprias:** os IALabs ilustram a alternativa de reaproveitar computadores para executar ferramentas, manter dados e evidências e eventualmente usar modelos locais. Isso permite maior controle sobre o ambiente, mas não elimina custos ou a necessidade de manutenção. Operar sem internet só é possível para as etapas que não dependem de serviços externos.
+
+**Híbrido:** um orquestrador LangGraph pode encaminhar trabalhos para serviços na nuvem e, por meio de clientes MCP compatíveis, para servidores locais autorizados. É possível começar na nuvem e incorporar recursos próprios posteriormente. MCP é uma interface para disponibilizar ferramentas; LangGraph é uma opção para organizar a execução. Um não substitui o outro.
+
+Em produção, configurar persistência e recuperação de estado, autorização por ferramenta, limites de execução, idempotência para operações com efeitos externos e armazenamento de evidências. Checkpoints não garantem, sozinhos, execução única de efeitos externos. Nunca exponha uma interface administrativa irrestrita à internet.
+
+### Experimento proposto — orquestração comparativa
+
+Sem substituir a infraestrutura existente, comparar um fluxo simples com o orquestrador atual e com LangGraph, utilizando o mesmo modelo, ferramentas autorizadas e entradas. Começar com uma ferramenta de leitura, depois uma compilação ou teste isolado. Verificar chamadas reais, resultado, hash do artefato, latência, custo, recuperação de falhas e ausência de efeitos duplicados. Repetir nos ambientes disponíveis. Só considerar uma migração se as evidências justificarem a mudança. **Proposta de estudo, ainda não executada nem homologada.**
+
+Referências: [LangGraph — conceitos e execução](https://docs.langchain.com/oss/python/langgraph/overview), [LangSmith — infraestrutura de implantação](https://docs.langchain.com/langsmith/data-plane).
+
 ## Dois exemplos Python com a mesma ferramenta
 
 Arquivos: [ferramenta.py](ferramenta.py), [sem_langgraph.py](sem_langgraph.py) e [com_langgraph.py](com_langgraph.py).
