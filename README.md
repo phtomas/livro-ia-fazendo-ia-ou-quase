@@ -28,7 +28,8 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 - [8 abordagens de modelos e sistemas para agentes](complementos/modelos-e-sistemas-para-agentes/index.html)
 - [Guia rápido — 120 conceitos de LLMs](complementos/llm-120-conceitos/index.html)
 - [Cinco sistemas de IA — vídeo, caderno técnico e laboratório reproduzível](complementos/cinco-sistemas-ia/index.html)
-- [Atualizações e erratas](ATUALIZACOES_E_ERRATAS.html)
+- [Atualizações e erratas — últimas cinco novidades e histórico por data](ATUALIZACOES_E_ERRATAS.html)
+- [RAG, CAG e KAG — conhecimento externo](complementos/rag-cag-kag/index.html)
 - [40 perguntas essenciais sobre LLMs — guia visual](complementos/llm-40-perguntas/index.html)
 - [LLMs explicados — roteiro auditado, exercícios e fontes](complementos/estudo-auditado-llms/index.html)
 - [Arquitetura funcional de um agente de IA — infográfico original](complementos/arquitetura-agente-ia/index.html)
@@ -42,3 +43,7 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 > Nada é “funcionou” sem prova. Simplicidade é força. Isole e meça antes de adivinhar. Não reinvente a roda. E cresçam juntos.
 
 **Atenção:** sempre use dados fictícios, não exponha tokens e confira requisitos e versões. Publique apenas conteúdo autorizado e não exponha informações sensíveis.
+
+## Manutenção do histórico público
+
+Toda publicação relevante ao leitor deve atualizar `ATUALIZACOES_E_ERRATAS.html` (um cartão por mudança, seção `data-day` da data local) e o registro técnico `ATUALIZACOES_E_ERRATAS.md`, no mesmo commit quando possível. O painel de últimas cinco e as contagens por data são derivados dos cartões; não manter listas paralelas. Verifique links e não confunda registro no Git com deploy confirmado.
