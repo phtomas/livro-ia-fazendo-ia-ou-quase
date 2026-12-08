@@ -1,0 +1,5 @@
+# Pix personalizado
+
+Correção motivada por teste do leitor: QR estático sem campo 54 apareceu como zero não editável no aplicativo bancário. O padrão prevê solicitação de valor ao pagador quando omitido; causa específica do comportamento do banco não determinada. A página agora gera BR Code estático com valor positivo explícito escolhido pelo leitor e CRC16/CCITT-FALSE. Chave e opção R$ 50 preservadas. QR de valor livre antigo não é exibido. Geração local, sem API externa. Biblioteca QRCode.js (MIT), upstream https://github.com/davidshimjs/qrcodejs, revisão 04f46c6a0708418cb7b96fc563eacae0fbf77674; licença em LICENSE-qrcodejs.txt.
+
+Validação nesta revisão: 7 entradas positivas, 8 inválidas rejeitadas, equivalência exata com o BR Code existente de R$ 50, TLV e CRC verificados. Renderização do QR personalizado no navegador e teste bancário ainda pendentes. Não declarar pagamento comprovado. Referência: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf (2.6.3).

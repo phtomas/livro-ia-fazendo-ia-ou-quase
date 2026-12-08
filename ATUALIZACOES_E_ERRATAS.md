@@ -24,6 +24,7 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 08/12/2026 | Correção do Pix: valor personalizado no portal | [Abrir](apoie/index.html) | Registro desta mudança; teste bancário pendente |
 | 08/12/2026 | Apoie o Laboratório Vivo — Pix voluntário | [Abrir](apoie/index.html) | Registro desta mudança |
 | 08/12/2026 | Novo painel de atualizações | [Abrir](ATUALIZACOES_E_ERRATAS.html#arquivo) | Registro desta mudança |
 | 08/12/2026 | RAG, CAG e KAG | [Abrir](complementos/rag-cag-kag/index.html) | [e0b79d858c9a](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/e0b79d858c9a) |
