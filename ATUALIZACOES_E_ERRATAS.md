@@ -24,6 +24,7 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 08/12/2026 | Apoie o Laboratório Vivo — Pix voluntário | [Abrir](apoie/index.html) | Registro desta mudança |
 | 08/12/2026 | Novo painel de atualizações | [Abrir](ATUALIZACOES_E_ERRATAS.html#arquivo) | Registro desta mudança |
 | 08/12/2026 | RAG, CAG e KAG | [Abrir](complementos/rag-cag-kag/index.html) | [e0b79d858c9a](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/e0b79d858c9a) |
 | 07/12/2026 | Agentes locais, na nuvem e híbridos | [Abrir](complementos/tool-calling-com-ou-sem-langgraph/index.html#tres-caminhos) | [e975697fb28a](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/e975697fb28a) |

@@ -28,6 +28,7 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 - [8 abordagens de modelos e sistemas para agentes](complementos/modelos-e-sistemas-para-agentes/index.html)
 - [Guia rápido — 120 conceitos de LLMs](complementos/llm-120-conceitos/index.html)
 - [Cinco sistemas de IA — vídeo, caderno técnico e laboratório reproduzível](complementos/cinco-sistemas-ia/index.html)
+- [Apoie o Laboratório Vivo — contribuição voluntária](apoie/index.html)
 - [Atualizações e erratas — últimas cinco novidades e histórico por data](ATUALIZACOES_E_ERRATAS.html)
 - [RAG, CAG e KAG — conhecimento externo](complementos/rag-cag-kag/index.html)
 - [40 perguntas essenciais sobre LLMs — guia visual](complementos/llm-40-perguntas/index.html)
