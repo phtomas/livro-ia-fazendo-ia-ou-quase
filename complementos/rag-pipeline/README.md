@@ -45,3 +45,7 @@ Complemento técnico visual do livro **IA fazendo IA — ou quase**, de José Al
 - [BM25 — referência técnica do método](https://en.wikipedia.org/wiki/Okapi_BM25)
 
 Diagramas didáticos explicam relações conceituais e não substituem testes de desempenho, segurança e qualidade.
+
+## Comparação com outras estratégias
+
+Veja também [RAG, CAG e KAG](../rag-cag-kag/README.md), que compara recuperação, cache e conhecimento relacional sem duplicar este pipeline.
