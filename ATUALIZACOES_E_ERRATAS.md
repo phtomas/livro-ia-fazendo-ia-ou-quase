@@ -24,6 +24,9 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 10/12/2026 | Os sete estágios da IA | [Abrir](videos/index.html#complementar-sete-estagios-ia) | [5090026cd1e5](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/5090026cd1e566164862e881d2f10bedb2bfdab4) |
+| 10/12/2026 | Construa um segundo cérebro com IA | [Abrir](videos/index.html#complementar-segundo-cerebro) | [af26261f2452](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/af26261f245276a95feaf4481d4d3468fab977fe) |
+| 09/12/2026 | IA aprendendo com os próprios erros | [Abrir](videos/index.html#complementar-ia-aprende-com-erros) | [1c534a6fc7ad](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/1c534a6fc7ad29afe0e34d6f5af71f4e759c4ef0) |
 | 08/12/2026 | Correção do Pix: valor personalizado no portal | [Abrir](apoie/index.html) | Registro desta mudança; teste bancário pendente |
 | 08/12/2026 | Apoie o Laboratório Vivo — Pix voluntário | [Abrir](apoie/index.html) | Registro desta mudança |
 | 08/12/2026 | Novo painel de atualizações | [Abrir](ATUALIZACOES_E_ERRATAS.html#arquivo) | Registro desta mudança |
