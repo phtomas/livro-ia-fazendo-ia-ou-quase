@@ -24,6 +24,8 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 17/12/2026 | LangChain na bancada | [Abrir](complementos/langchain-na-bancada/index.html) | Material autoral e ensaio registrados nesta mudança Git |
+| 17/12/2026 | IA agêntica com evidências | [Abrir](complementos/ia-agentica-com-evidencias/index.html) | Material autoral e ensaio registrados nesta mudança Git |
 | 15/12/2026 | MCP na prática: arquivos, falhas e evidências | [Abrir](complementos/10-conceitos-mcp/index.html#operacao-arquivos) | Ampliação registrada nesta mudança Git |
 | 10/12/2026 | Os sete estágios da IA | [Abrir](videos/index.html#complementar-sete-estagios-ia) | [5090026cd1e5](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/5090026cd1e566164862e881d2f10bedb2bfdab4) |
 | 10/12/2026 | Construa um segundo cérebro com IA | [Abrir](videos/index.html#complementar-segundo-cerebro) | [af26261f2452](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/af26261f245276a95feaf4481d4d3468fab977fe) |

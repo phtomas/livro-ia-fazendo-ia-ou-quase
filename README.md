@@ -23,6 +23,8 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 - [Fundamentos de Machine Learning — das bases clássicas às LLMs](complementos/fundamentos-machine-learning-para-llms/index.html)
 - [Caderno visual de IA e ML — 15 diagramas e PDF](complementos/caderno-visual-fundamentos-ia-ml/index.html)
 - [Panorama: IA, ML, DL, IA generativa, LLMs, RAG e agentes](complementos/panorama-ia-ml-dl-genai-llm-rag-agentes/index.html)
+- [LangChain na bancada](complementos/langchain-na-bancada/index.html)
+- [IA agêntica com evidências](complementos/ia-agentica-com-evidencias/index.html)
 - [Tool Calling — com e sem LangGraph](complementos/tool-calling-com-ou-sem-langgraph/index.html)
 - [10 conceitos essenciais de MCP — diagrama e guia técnico](complementos/10-conceitos-mcp/index.html)
 - [8 abordagens de modelos e sistemas para agentes](complementos/modelos-e-sistemas-para-agentes/index.html)

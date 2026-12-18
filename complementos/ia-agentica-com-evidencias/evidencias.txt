@@ -1,0 +1,15 @@
+test_acao_proibida (test_missao.Testes.test_acao_proibida) ... ok
+test_erro (test_missao.Testes.test_erro) ... ok
+test_limite (test_missao.Testes.test_limite) ... ok
+test_pass (test_missao.Testes.test_pass) ... ok
+test_reexecucao (test_missao.Testes.test_reexecucao) ... ok
+test_repeticao (test_missao.Testes.test_repeticao) ... ok
+test_sem_prova (test_missao.Testes.test_sem_prova) ... ok
+test_tool_ok_teste_fail (test_missao.Testes.test_tool_ok_teste_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK
+{"status": "PASS", "journal": [{"passo": 1, "evento": "INICIO", "missao": "DEMO", "limite": 3}, {"passo": 2, "evento": "TOOL", "acao": "ler", "resultado": {"estado": "OK"}}, {"passo": 3, "evento": "TOOL", "acao": "validar", "resultado": {"teste": "PASS"}}, {"passo": 4, "evento": "FIM", "status": "PASS"}]}
+{"status": "EVIDENCIA_INSUFICIENTE", "journal": [{"passo": 1, "evento": "INICIO", "missao": "DEMO", "limite": 3}, {"passo": 2, "evento": "TOOL", "acao": "ler", "resultado": {"estado": "OK"}}, {"passo": 3, "evento": "TOOL", "acao": "validar", "resultado": {"teste": "FAIL"}}, {"passo": 4, "evento": "FIM", "status": "EVIDENCIA_INSUFICIENTE"}]}

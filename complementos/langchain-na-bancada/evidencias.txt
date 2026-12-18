@@ -1,0 +1,14 @@
+test_hash_independente (test_bancada.TesteBancada.test_hash_independente) ... ok
+test_invalido (test_bancada.TesteBancada.test_invalido) ... ok
+test_limiar (test_bancada.TesteBancada.test_limiar) ... ok
+test_normal (test_bancada.TesteBancada.test_normal) ... ok
+test_parser_rejeita (test_bancada.TesteBancada.test_parser_rejeita) ... ok
+test_vazio (test_bancada.TesteBancada.test_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK
+{"estado":"OK","evidencia":"dccd9241d5774e2526425a96a408671bc19eaa3caa82ef21abcefcfe9f058f63"}
+{"estado":"REVISAR","evidencia":"a4b6a654147ebdbc92fe730f8917765474396d7a45ca7c39fd4a2811815a944f"}
+{"estado":"SEM_DADOS","evidencia":"9156a4bf703d54ca73f22575c60e556b1388271e4e7db90d6dc55054b908d176"}
