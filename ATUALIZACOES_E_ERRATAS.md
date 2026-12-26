@@ -24,6 +24,7 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 26/12/2026 | Ollama na bancada — protocolo de homologação | [Abrir](laboratorio/ia-local/homologacao-modelos.html) | [e7f63c0ee0e1](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/e7f63c0ee0e1e8b2b0ce6fd822cf719948916beb); roteiro proposto, não benchmark executado |
 | 17/12/2026 | LangChain na bancada | [Abrir](complementos/langchain-na-bancada/index.html) | Material autoral e ensaio registrados nesta mudança Git |
 | 17/12/2026 | IA agêntica com evidências | [Abrir](complementos/ia-agentica-com-evidencias/index.html) | Material autoral e ensaio registrados nesta mudança Git |
 | 15/12/2026 | MCP na prática: arquivos, falhas e evidências | [Abrir](complementos/10-conceitos-mcp/index.html#operacao-arquivos) | Ampliação registrada nesta mudança Git |
