@@ -42,6 +42,7 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 - [LAB-AGENTE-01 — Crie seu primeiro agente: videoaula, código e testes](laboratorio/agente-matinal/index.html)
 
 - [LAB-LOCAL-01 — IA local privada: videoaula, implantação, código e testes](laboratorio/ia-local/index.html)
+- [Ollama na bancada — protocolo de homologação de modelos locais](laboratorio/ia-local/homologacao-modelos.html)
 
 > Nada é “funcionou” sem prova. Simplicidade é força. Isole e meça antes de adivinhar. Não reinvente a roda. E cresçam juntos.
 
