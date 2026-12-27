@@ -24,6 +24,7 @@ Curadoria inicial reconstruída do histórico Git em 08/12/2026. Datas em Americ
 
 | Data | Atualização | Destino | Evidência Git |
 |---|---|---|---|
+| 27/12/2026 | Decodificação na bancada — ensaio com probabilidades fictícias | [Abrir](complementos/llm-40-perguntas/index.html#ensaio-decodificacao) | [45196f84a207](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/45196f84a20713acebda28ea5a0218e612104692); testes offline executados |
 | 26/12/2026 | Ollama na bancada — protocolo de homologação | [Abrir](laboratorio/ia-local/homologacao-modelos.html) | [e7f63c0ee0e1](https://github.com/phtomas/livro-ia-fazendo-ia-ou-quase/commit/e7f63c0ee0e1e8b2b0ce6fd822cf719948916beb); roteiro proposto, não benchmark executado |
 | 17/12/2026 | LangChain na bancada | [Abrir](complementos/langchain-na-bancada/index.html) | Material autoral e ensaio registrados nesta mudança Git |
 | 17/12/2026 | IA agêntica com evidências | [Abrir](complementos/ia-agentica-com-evidencias/index.html) | Material autoral e ensaio registrados nesta mudança Git |
