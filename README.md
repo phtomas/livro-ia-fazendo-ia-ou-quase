@@ -34,6 +34,7 @@ Este portal reúne sumário, documentação complementar, experimentos, exemplos
 - [Atualizações e erratas — últimas cinco novidades e histórico por data](ATUALIZACOES_E_ERRATAS.html)
 - [RAG, CAG e KAG — conhecimento externo](complementos/rag-cag-kag/index.html)
 - [40 perguntas essenciais sobre LLMs — guia visual](complementos/llm-40-perguntas/index.html)
+- [Decodificação na bancada — ensaio de probabilidade](complementos/llm-40-perguntas/index.html#ensaio-decodificacao)
 - [LLMs explicados — roteiro auditado, exercícios e fontes](complementos/estudo-auditado-llms/index.html)
 - [Arquitetura funcional de um agente de IA — infográfico original](complementos/arquitetura-agente-ia/index.html)
 - [Arquitetura de um pipeline RAG — diagrama revisado](complementos/rag-pipeline/index.html)
